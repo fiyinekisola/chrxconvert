@@ -12,7 +12,7 @@ Install Linux onto your Chromebook. Dual-boot alongside ChromeOS for maximum fle
 
 **[chrx.org](https://chrx.org/)**
 <br />
-**[github.com/reynhout/chrx](https://github.com/reynhout/chrx)**
+**[github.com/fiyinekisola/chrx](https://github.com/fiyinekisola/chrxconvert)**
 
 ## status
 
